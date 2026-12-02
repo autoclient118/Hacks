@@ -1,8 +1,14 @@
 # Hacks
-Eaglercraft hack for the people that it blocked by school
-It not my hack client but i can keep updates the newest one
-And sometime i going to add the game link
-And i going to put some web browser link
-The OverPower-Item may not work if not work I going to fix it
-The New UnKnown-Item May Not Work If Not Work Tell Me In Comment So I Can Fix It
-Btw The CLient Update It Going To Stop For Some Day
+1. Eaglercraft hack for the people that it blocked by school
+
+2. It not my hack client but i can keep updates the newest one
+
+3. And sometime i going to add the game link
+
+4. And i going to put some web browser link
+
+5.The OverPower-Item may not work if not work I going to fix it
+
+6. The New UnKnown-Item May Not Work If Not Work Tell Me In Comment So I Can Fix It
+
+7. Btw The CLient Update It Going To Stop For Some Day
