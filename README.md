@@ -12,3 +12,5 @@
 6. The New UnKnown-Item May Not Work If Not Work Tell Me In Comment So I Can Fix It
 
 7. Btw The CLient Update It Going To Stop For Some Day
+
+8. The fastest-pickaxe and god-sword and hacker-sword and lord's-sword and op-armorkit and potion-of-deth and wrath-of-hell-(sword) it not my if you want to know where it from here it the link https://github.com/SoyNashi/Minecraft-op-items-1.12.2
